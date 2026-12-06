@@ -42,55 +42,55 @@ enableRobotsTXT = true
     # heroBg and link are unset: the banner uses brand, links use action.
     [params.theme.colors]
       # Brand: nav, footer, h1/h2, main button. textOnDark sits on it.
-      brand = '#1F3A5F'
+      brand = '#263E47'
       # Main button when hovered.
-      brandHover = '#542668'
+      brandHover = '#E77C65'
       # Outline button borders, focus rings, How it works icons. No text on it.
-      brandOutline = '#735FAB'
+      brandOutline = '#8DB9A7'
       # Tag chips, table headers, section dividers. Brand-colored text on it.
-      brandTint = '#BAB3D4'
+      brandTint = '#C9DED3'
 
       # Section backgrounds: full-width bands on landing pages.
       # Light bands. Dark text on it.
-      sectionLightBg = '#E1DFED'
+      sectionLightBg = '#DCE9E2'
       # Dark bands. textOnDark on it.
-      sectionDarkBg = '#19112D'
+      sectionDarkBg = '#1A2C33'
 
       # Action: teal for filters, focus rings, and links. Separate from brand.
-      action = '#2E6060'
+      action = '#B8472F'
       # Text and thin borders on actionLight.
-      actionDark = '#142929'
+      actionDark = '#6E2A1B'
       # Light bands. Dark text on it.
-      actionLight = '#E3D5CA'
+      actionLight = '#F8E2DA'
 
       # Small highlights. Not brand or action.
       # Search highlights and featured card borders. textStrong on it.
-      highlight = '#E3D5CA'
+      highlight = '#E5BC5B'
       # Pink accent bars. textStrong on it.
-      accentLight = '#D5BDAF'
+      accentLight = '#F1D99A'
 
       # Text and surfaces.
       # Page background. Body text sits on it.
-      pageBg = '#EDEDE9'
+      pageBg = '#F6F0E7'
       # Card, dropdown, and white-button backgrounds.
-      surface = '#F5EBE0'
+      surface = '#FFFCF7'
       # Text on brand, the hero, and dark bands. Same cream as surface.
-      textOnDark = '#F5EBE0'
+      textOnDark = '#F6F0E7'
       # Card borders, dividers, inactive filter chips.
-      border = '#D6CCC2'
+      border = '#D9D2C5'
       # Paragraphs and lists.
-      text = '#374151'
+      text = '#2F3B40'
       # Bold text, card titles, and text on yellow, pink, and green.
-      textStrong = '#111827'
+      textStrong = '#17262C'
 
       # Links when hovered.
-      linkHover = '#1F4345'
+      linkHover = '#8E3521'
       # Nav link hover, links in dark bands, search focus ring.
-      linkOnDark = '#2DD4BF'
+      linkOnDark = '#E5BC5B'
 
       # Blog cards with no image. The title on the tile is textOnDark.
-      blogPlaceholder1 = '#BB82B0'
-      blogPlaceholder2 = '#6B5B95'
+      blogPlaceholder1 = '#8DB9A7'
+      blogPlaceholder2 = '#E77C65'
 
       # Member colors. Tags, pathways, and charts only.
       memberGreen = '#3F7D4E'
