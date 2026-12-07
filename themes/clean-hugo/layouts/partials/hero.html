@@ -35,12 +35,19 @@
 {{ $subtitle := $hero.subtitle }}
 {{ $excerpt := .Description | default $hero.excerpt }}
 {{ $buttons := $hero.buttons }}
+{{ $heroImage := $hero.image }}
 
+{{ if $heroImage }}
+<section class="hero hero--image"
+  style="background-color: {{ $heroColor }};
+    background-image: url('{{ $heroImage | relURL }}');">
+{{ else }}
 <section class="hero" style="background-color: {{ $heroColor }};">
+{{ end }}
   <div class="container">
     <div class="hero__grid">
       <div class="hero__content">
-        <h1 class="hero__title">{{ $title }}</h1>
+        <h1 class="hero__title">{{ $title | safeHTML }}</h1>
         {{ with $subtitle }}<p class="hero__subtitle">{{ . }}</p>{{ end }}
         {{ with $excerpt }}<p class="hero__excerpt">{{ . | markdownify }}</p>{{ end }}
         {{ with $buttons }}

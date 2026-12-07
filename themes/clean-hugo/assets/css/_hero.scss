@@ -77,4 +77,37 @@
     }
   }
 
+  /* Optional background image (front matter: hero.image) with a dark
+     gradient overlay so white text keeps its contrast */
+  &--image {
+    position: relative;
+    background-size: cover;
+    background-position: center right;
+    background-repeat: no-repeat;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(38, 62, 71, 0.94) 0%,
+        rgba(38, 62, 71, 0.8) 100%
+      );
+
+      @media (min-width: $breakpoint-md) {
+        background: linear-gradient(
+          90deg,
+          rgba(38, 62, 71, 0.96) 0%,
+          rgba(38, 62, 71, 0.88) 40%,
+          rgba(38, 62, 71, 0.6) 70%,
+          rgba(38, 62, 71, 0.45) 100%
+        );
+      }
+    }
+
+    > .container {
+      position: relative;
+    }
+  }
 }
