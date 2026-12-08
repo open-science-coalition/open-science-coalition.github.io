@@ -29,7 +29,18 @@ enableRobotsTXT = true
   blog_title = 'Blog'
 
   [params.footer]
-    mission = '''Supported by the <a href="https://sloan.org/">Sloan Foundation</a> and the <a href="https://www.moore.org/">Moore Foundation</a>.'''
+    mission = '''The Open Science Coalition is fiscally sponsored by <a href="https://www.codeforsociety.org/">Code for Science and Society</a> and supported by the <a href="https://sloan.org/">Sloan Foundation</a> and the <a href="https://www.moore.org/">Moore Foundation</a>.'''
+    # Hide the theme's "© year Site Title" line (default: shown)
+    copyright = false
+
+    # Optional license line and badge; each key is optional
+    [params.footer.license]
+      text = '''All content is available under a Creative Commons
+        <a href="https://creativecommons.org/licenses/by/4.0/">Attribution
+        4.0 International license</a>, except where otherwise stated.'''
+      url = 'https://creativecommons.org/licenses/by/4.0/'
+      image = 'images/cc-by.png'
+      imageAlt = 'CC BY 4.0'
 
   [params.theme]
     enableFontAwesome = true
