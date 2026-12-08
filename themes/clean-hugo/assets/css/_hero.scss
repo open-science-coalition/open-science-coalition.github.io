@@ -91,17 +91,17 @@
       inset: 0;
       background: linear-gradient(
         180deg,
-        rgba(38, 62, 71, 0.94) 0%,
-        rgba(38, 62, 71, 0.8) 100%
+        color-mix(in srgb, var(--color-brand) 94%, transparent) 0%,
+        color-mix(in srgb, var(--color-brand) 80%, transparent) 100%
       );
 
       @media (min-width: $breakpoint-md) {
         background: linear-gradient(
           90deg,
-          rgba(38, 62, 71, 0.96) 0%,
-          rgba(38, 62, 71, 0.88) 40%,
-          rgba(38, 62, 71, 0.6) 70%,
-          rgba(38, 62, 71, 0.45) 100%
+          color-mix(in srgb, var(--color-brand) 96%, transparent) 0%,
+          color-mix(in srgb, var(--color-brand) 88%, transparent) 40%,
+          color-mix(in srgb, var(--color-brand) 60%, transparent) 70%,
+          color-mix(in srgb, var(--color-brand) 45%, transparent) 100%
         );
       }
     }

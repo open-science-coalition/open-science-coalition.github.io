@@ -5,7 +5,6 @@ draft: false
 layout: splash
 description: "Five organizations working together to expand who can do research."
 hero:
-  color: "#1F3A5F"
   image: "/images/orb/orb-home.svg"
 # cards:
 #   - title: "Placeholder one"
