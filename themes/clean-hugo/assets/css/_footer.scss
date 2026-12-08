@@ -124,6 +124,15 @@
     font-size: 0.68rem;
   }
 
+  /* Optional license badge (front matter: params.footer.license.image).
+     Inverted so a dark badge reads on the dark footer. */
+  &__license-badge {
+    height: 22px;
+    width: auto;
+    vertical-align: middle;
+    filter: invert(1) brightness(1.6);
+  }
+
   &__netlify {
     margin-top: $spacing-sm;
     text-align: center;
