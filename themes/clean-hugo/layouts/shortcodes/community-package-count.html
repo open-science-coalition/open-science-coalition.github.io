@@ -1,7 +1,7 @@
 {{- $community := .Get "community" | default .Page.Params.community | default "astropy" -}}
 {{- $packages := partial "packages/community-filter.html" (dict
     "community" $community
-    "packages" .Page.Site.Data.packages
+    "packages" (partial "site-data.html").packages
 ) -}}
 {{- $total := len $packages -}}
 {{- $name := .Get "name" | default (.Page.Title | default ($community | title)) -}}
