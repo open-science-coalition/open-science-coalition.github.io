@@ -2,7 +2,7 @@
 # Docs: https://lychee.cli.rs/
 #
 # Domain skips live in .lycheeignore.
-# CI: .github/workflows/build-site.yml (--root-dir public).
+# CI: .github/workflows/checks.yml (--root-dir public).
 
 verbose = "info"
 format = "detailed"
