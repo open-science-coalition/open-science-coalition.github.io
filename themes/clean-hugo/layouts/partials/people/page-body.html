@@ -6,11 +6,11 @@
   </div>
 </div>
 
-{{ if .Site.Data.contributors }}
-<script>window.pyOpenSciContributors = {{ .Site.Data.contributors | jsonify | safeJS }};</script>
+{{ if (partial "site-data.html").contributors }}
+<script>window.pyOpenSciContributors = {{ (partial "site-data.html").contributors | jsonify | safeJS }};</script>
 <div x-data="peopleFilter()" x-init="initPeople(window.pyOpenSciContributors)">
 
-  {{ $board := where .Site.Data.contributors "board" true }}
+  {{ $board := where (partial "site-data.html").contributors "board" true }}
   {{ if $board }}
     <section class="people-page__section">
       <div class="container">
@@ -24,7 +24,7 @@
     </section>
   {{ end }}
 
-  {{ $advisory := where .Site.Data.contributors "advisory" true }}
+  {{ $advisory := where (partial "site-data.html").contributors "advisory" true }}
   {{ if $advisory }}
     <section class="people-page__section">
       <div class="container">
@@ -40,7 +40,7 @@
   {{ end }}
 
 
-  {{ $totalPeople := len .Site.Data.contributors }}
+  {{ $totalPeople := len (partial "site-data.html").contributors }}
   <section class="people-page__section">
     <div class="container">
       {{ partial "heading.html" (dict "level" 2 "text" "Community Contributors") }}
@@ -56,7 +56,7 @@
     </div>
   </section>
 
-  {{ $emeritus := where .Site.Data.contributors "emeritus_advisory" true }}
+  {{ $emeritus := where (partial "site-data.html").contributors "emeritus_advisory" true }}
   {{ if $emeritus }}
     <section class="people-page__section full-width bg-primary">
       <div class="container py-12">

@@ -56,7 +56,7 @@
 
     {{/* Topic filters — fixed order from data/blog_topics.yml */}}
     {{ $topicOrder := slice "community" "learn" "software" "updates" }}
-    {{ $topicsData := .Site.Data.blog_topics | default dict }}
+    {{ $topicsData := (partial "site-data.html").blog_topics | default dict }}
     <div class="filter-row blog-grid__filters" role="group" aria-label="Filter posts by topic">
       <button type="button" class="filter-btn" data-category="all" aria-pressed="true" aria-label="View all posts">View All</button>
       {{ range $topicOrder }}
