@@ -1,0 +1,62 @@
+---
+title: "From Surviving to Thriving: A Convening to Reclaim and Sustain Open Science Communities"
+date: 2025-09-15
+type: blog
+excerpt: "Five open science organisations convene to chart a collective path forward, with support from The Navigation Fund."
+author:
+  - Kari L. Jordan
+  - Erin Becker
+  - Daniela Saderi
+  - Vanessa Fairhurst
+  - Patricia Herterich
+  - Noam Ross
+  - Yanina Bellini Saibene
+  - Leah Wasser
+  - Yo Yehudi
+blog_topic: community
+toc: false
+comments: false
+image:
+  src: images/orb/orb-post-1.svg
+  alt: Five overlapping circles in the founding organizations' colors
+---
+
+*This post first appeared on the five founding organizations' sites in September 2025, before the coalition had a name. It is the first entry in our story. Published on [PREreview](https://prereview.org/blog/from-surviving-to-thriving), [Open Life Science](https://we-are-ols.org/posts/2025/09/15/from-surviving-to-thriving/), [The Carpentries](https://carpentries.org/blog/2025/09/convening-to-reclaim-and-sustain-open-science-communities/), [rOpenSci](https://ropensci.org/blog/2025/09/15/collaboration-communities/), and [pyOpenSci](https://www.pyopensci.org/blog/pyopensci-surviving-to-thriving.html); republished under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+Open science has transformed how research is conducted, shared, and reused. Yet the organisations at the heart of this transformation are often left vulnerable, underfunded, and disconnected from one another. To move from simply surviving to truly thriving, five leading open science organisations ([The Carpentries](https://carpentries.org/), [OLS](https://we-are-ols.org/), [rOpenSci](https://ropensci.org/), [pyOpenSci](https://www.pyopensci.org/), and [PREreview](https://prereview.org/)) are convening to chart a collective path forward. We are so grateful to The Navigation Fund for supporting this work, and invite our communities to review the [full proposal](https://commons.datacite.org/doi.org/10.71707/qttn-3j47) online.
+
+## Why This Convening Matters
+
+Our work has reshaped scientific culture by modeling inclusive, participatory, and transparent practices. But despite the global reach and impact of our communities, we face shared challenges:
+
+* Chronic underfunding that undermines our ability to plan and grow.
+* Fragmentation across networks, which weakens collective visibility and coordination.
+* Unsustainable engagement models that over-rely on volunteers without adequate support systems.
+
+Like a single thread, each of our organisations is fragile alone; together, we can weave a stronger, more resilient open science fabric.
+
+## Current Gaps
+
+Open science is built on collaboration and transparency, but too often the organisations building this infrastructure operate in silos. The result is uneven visibility, duplicated efforts, and missed opportunities to align strategies. Community-driven organisations like ours face distinct challenges compared with technical infrastructure projects: recruiting contributors is not enough if the structures and motivation to sustain their engagement are missing.
+
+This fragmentation is not just an internal problem; it's a loss for the broader research ecosystem that depends on our work.
+
+## Our Approach
+
+We are planning a strategic, in-person convening of leadership from our five organisations. This gathering will focus on:
+
+* Shared financial sustainability: Developing collective, value-aligned models for funding and resource generation.
+* Collaborative engagement strategies: Designing systems that strengthen and connect our communities across roles, regions, and lived experiences.
+* Equity-centered design: Ensuring accessibility, usability, and meaningful participation for all involved.
+
+Facilitated by [Wildly Open](https://wildlyopen.com/), we are excited to explore and better understand what is (and isn't) working, and then build durable models for collaboration and sustainability.
+
+## What We Aim to Deliver
+
+* A coordinated sustainability strategy that reflects the shared values of our organisations.
+* A funder-facing pitch to mobilise resources in support of this strategy.
+* Stronger ties among our organisations that extend beyond the convening, creating lasting impact.
+
+## The Bigger Picture
+
+This convening is not an isolated event. It's the first step in scaling a movement that reimagines how values-driven open science organisations can grow together, share resources, and strengthen the ecosystem we collectively serve. By working together, we can ensure that the future of open science is not only innovative, but also equitable, sustainable, and resilient.
