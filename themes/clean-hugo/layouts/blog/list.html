@@ -26,16 +26,23 @@
     {{/* Empty state - no posts */}}
     {{ if eq (len $allPosts) 0 }}
     <div class="blog-grid__empty">
-      <p class="blog-grid__empty-message">No blog posts yet. Check back soon!</p>
+      <p class="blog-grid__empty-message">No posts yet. Check back soon!</p>
     </div>
     {{ else }}
 
-    {{/* Featured post is always the most recent (first post from recent posts) */}}
+    {{/*
+      Page param show_featured (default true): most recent post as a large card
+      with sidebar posts beside it. Set to false in the section's _index.md to
+      show all posts in one uniform grid.
+    */}}
+    {{ $showFeatured := .Params.show_featured | default true }}
     {{ $featuredPost := false }}
     {{ $sidebarPosts := slice }}
     {{ $remainingPosts := slice }}
 
-    {{ if gt (len $recentPosts) 0 }}
+    {{ if not $showFeatured }}
+      {{ $remainingPosts = $recentPosts }}
+    {{ else if gt (len $recentPosts) 0 }}
       {{ $featuredPost = index $recentPosts 0 }}
       {{ $sidebarCount := .Site.Params.blog.sidebar_count | default 2 }}
       {{ $skipCount := add $sidebarCount 1 }}
@@ -50,8 +57,8 @@
     {{/* Topic filters — fixed order from data/blog_topics.yml */}}
     {{ $topicOrder := slice "community" "learn" "software" "updates" }}
     {{ $topicsData := .Site.Data.blog_topics | default dict }}
-    <div class="filter-row blog-grid__filters" role="group" aria-label="Filter blog posts by topic">
-      <button type="button" class="filter-btn" data-category="all" aria-pressed="true" aria-label="View all blog posts">View All</button>
+    <div class="filter-row blog-grid__filters" role="group" aria-label="Filter posts by topic">
+      <button type="button" class="filter-btn" data-category="all" aria-pressed="true" aria-label="View all posts">View All</button>
       {{ range $topicOrder }}
         {{ $entry := index $topicsData . }}
         {{ if $entry }}
@@ -75,7 +82,7 @@
     </div>
     {{ end }}
 
-    {{/* Remaining posts grid */}}
+    {{/* Posts grid: remaining posts, or all posts when show_featured is false */}}
     {{ if gt (len $remainingPosts) 0 }}
     <div class="blog-grid__posts">
       {{ range $index, $post := $remainingPosts }}
