@@ -24,6 +24,9 @@ user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTM
 # 401/403 are common on bot-protected pages. 429 is rate limiting.
 accept = ["200..=403", "429"]
 
-include_fragments = false
+# Fragment checking is off by default. include_fragments is left unset on
+# purpose: lychee >= 0.24 expects a string ("none", "anchor-only", ...),
+# while older versions expected a boolean, so any explicit value breaks one
+# of them.
 scheme = ["https", "file"]
 include_verbatim = false
